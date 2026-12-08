@@ -1,0 +1,21 @@
+## The Parking Ticket<br>
+#### Overview <br>
+This project was the final project due for my HONORS Intro to Data Science class at Howard University. I investigated a dataset of parking violations in the DC area during September 2026, specifically looking into how parking violation patterns reflect human behavior.<br>
+The name of this data set is "Parking Violations Issued in September 2026" and is made publicly available by data.gov. It includes 89078 rows and 31 columns containing information about the location and nature of each violation. The data set was last updated on October 15th, and was downloaded by me on November 20th.<br>
+Dataset Link: https://catalog.data.gov/dataset/parking-violations-issued-in-september-2026<br>
+#### Tools Used:<br>
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly.express
+- Jupyter Notebook
+#### Key Findings<br>
+Through my data analysis, I gained key insights on how the flow of the work-week and the work-month directly influence parking ticket volume. Furthermore, most violations are easily preventable and have cheap fines. However, we cannot assume these patterns hold true for other areas, especially non-urban areas.<br>
+#### Repository Contents:
+- 'The Parking Ticket.pdf': Written report summarizing methods, process, and key findings with key visualizations.
+- 'kingston_davies_final_project.csv': Final, cleaned dataset used for visualizations and EDA.
+- 'kingstondavies_finalpresi.pptx': PowerPoint presentation summarizing methods, process, and key findings with key visualizations.
+- 'kingstondavies_finalproject.ipynb': Jupyter Notebook containing all code and output for data cleaning, understanding, analysis, and visualization.
+- 'kingstondavies_finalproject.html': Jupyter Notebook in HTML format.
